@@ -1,0 +1,48 @@
+# Nessus scan results and sensitive data
+*.nessus
+*.db
+*.log
+scan-results/
+reports/
+
+# Credentials and configuration files with sensitive data
+*credentials*.yml
+*credentials*.yaml
+*credentials*.json
+*config*.yml
+*config*.yaml
+*config*.json
+.env
+.secrets
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Nessus specific
+nessus_plugins/
+plugin_feed/

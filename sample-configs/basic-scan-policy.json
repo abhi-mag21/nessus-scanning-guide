@@ -1,0 +1,65 @@
+{
+  "policy": {
+    "name": "Basic Network Security Scan",
+    "description": "Standard vulnerability assessment for network infrastructure",
+    "settings": {
+      "basic": {
+        "name": "Basic Network Security Scan",
+        "description": "Comprehensive network vulnerability scan",
+        "launch_now": false,
+        "enabled": true,
+        "scanner_name": "Local Scanner",
+        "folder_id": 2,
+        "policy_id": 1,
+        "text_targets": "192.168.1.0/24",
+        "file_targets": ""
+      },
+      "discovery": {
+        "host_discovery": [
+          "Ping the remote host",
+          "TCP ping destination ports",
+          "UDP ping destination ports"
+        ],
+        "port_scanning": {
+          "port_range": "default",
+          "consider_unscanned_ports_closed": "no"
+        },
+        "service_discovery": [
+          "Probe all ports to find services",
+          "Try to perform service recognition"
+        ]
+      },
+      "assessment": {
+        "general": {
+          "accurate_os_identification": "yes",
+          "enable_plugin_debugging": "no",
+          "audit_the_local_security_policy": "yes",
+          "log_live_hosts": "yes"
+        },
+        "brute_force": {
+          "http_login": "yes",
+          "ssh_login": "yes",
+          "telnet_login": "yes",
+          "snmp_login": "yes"
+        },
+        "web_applications": {
+          "scan_web_applications": "yes",
+          "web_app_tests": "enabled",
+          "max_pages_to_crawl": "200"
+        }
+      },
+      "report": {
+        "output": "complete",
+        "format": "html",
+        "verbosity": "normal"
+      },
+      "advanced": {
+        "max_hosts": "30",
+        "max_checks": "5",
+        "recv_timeout": "5",
+        "backports": "automatic",
+        "allow_post_scan_editing": "yes"
+      }
+    }
+  }
+}
